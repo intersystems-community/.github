@@ -18,6 +18,6 @@ Official, supported InterSystems projects — these are hosted in the [InterSyst
 
 ## Related Resources
 - [InterSystems Developer Community](https://community.intersystems.com)
-- [Open Exchange](https://openexchange.intersystems.com) — publish and discover InterSystems-based solutions
+- [Open Exchange app gallery](https://openexchange.intersystems.com) — publish and discover InterSystems-based solutions
 - [Official InterSystems GitHub](https://github.com/intersystems) — official and supported repositories
 
